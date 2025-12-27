@@ -1,0 +1,9 @@
+com/examly/springapp/model/Department.class
+com/examly/springapp/repository/DepartmentRepository.class
+com/examly/springapp/model/User.class
+com/examly/springapp/repository/GrievanceCategoryRepository.class
+com/examly/springapp/model/Grievance.class
+com/examly/springapp/repository/UserRepository.class
+com/examly/springapp/model/GrievanceCategory.class
+com/examly/springapp/controller/FeedbackController.class
+com/examly/springapp/model/Comment.class
